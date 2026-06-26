@@ -1,0 +1,100 @@
+/* STRAWBERRYSENSE - Shared Stylesheet */
+
+:root {
+    --strawberry-red: #c0392b;
+    --strawberry-red-dark: #962d22;
+    --leaf-green: #2e7d32;
+    --leaf-green-light: #e8f5e9;
+    --cream: #fff8f0;
+    --text-dark: #2b2118;
+    --warning-amber: #e67e22;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--text-dark);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--strawberry-red) !important;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background-color: #ffffff;
+    border-right: 1px solid #eee0d6;
+}
+
+.sidebar .nav-link {
+    color: var(--text-dark);
+    border-radius: 8px;
+    margin-bottom: 4px;
+    padding: 10px 14px;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+    background-color: var(--leaf-green-light);
+    color: var(--leaf-green);
+    font-weight: 600;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.card-stat {
+    border-left: 5px solid var(--strawberry-red);
+}
+
+.card-stat.green {
+    border-left-color: var(--leaf-green);
+}
+
+.card-stat.amber {
+    border-left-color: var(--warning-amber);
+}
+
+.btn-primary {
+    background-color: var(--strawberry-red);
+    border-color: var(--strawberry-red);
+}
+
+.btn-primary:hover {
+    background-color: var(--strawberry-red-dark);
+    border-color: var(--strawberry-red-dark);
+}
+
+.btn-success {
+    background-color: var(--leaf-green);
+    border-color: var(--leaf-green);
+}
+
+.badge-anomaly {
+    background-color: var(--warning-amber);
+    color: white;
+}
+
+.badge-normal {
+    background-color: var(--leaf-green);
+    color: white;
+}
+
+.login-card {
+    max-width: 420px;
+    margin: 80px auto;
+}
+
+.brand-icon {
+    font-size: 2rem;
+}
+
+.section-title {
+    font-weight: 700;
+    color: var(--strawberry-red-dark);
+    margin-bottom: 1rem;
+}
